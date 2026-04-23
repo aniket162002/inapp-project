@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>inApp — Smart links that open apps directly</title>
+    <meta
+      name="description"
+      content="Pixel-inspired clone of inApp landing experience with smart-link positioning, dark theme, hero artwork, and supporting sections."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo">inApp</a>
+        <nav class="menu">
+          <a href="#pricing">Pricing</a>
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">◐</button>
+          <a href="#" class="login-link">Log in</a>
+          <a href="#" class="cta-link">Get started</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="bg-shape shape-a"></div>
+        <div class="bg-shape shape-b"></div>
+        <div class="container hero-grid">
+          <div class="left-rail">リンク管理</div>
+
+          <div class="hero-copy">
+            <p class="eyebrow">LINK MANAGEMENT, PERFECTED</p>
+            <h1>
+              Smart links<br />
+              that open<br />
+              <span>apps directly</span>
+            </h1>
+            <p class="subtext">
+              Redirect in under 5ms. Deep link into native apps.<br />
+              Build stunning bio pages. All from one dashboard.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="#">Start for free</a>
+              <a class="secondary-btn" href="#pricing">See pricing →</a>
+            </div>
+            <p class="footnote">No credit card needed. Free forever plan.</p>
+          </div>
+
+          <article class="art-card" aria-label="Hero artwork card">
+            <div class="sun"></div>
+            <div class="mountains"></div>
+            <div class="boat"></div>
+            <footer>
+              <span>01</span>
+              <span>—</span>
+              <strong>inApp</strong>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="section container">
+        <h2>Built for campaigns, creators, and apps at scale</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Starter</h3>
+            <p class="price">$0</p>
+            <ul>
+              <li>Unlimited short links</li>
+              <li>Basic deep linking</li>
+              <li>1 workspace</li>
+            </ul>
+          </article>
+          <article class="card featured">
+            <h3>Growth</h3>
+            <p class="price">$49</p>
+            <ul>
+              <li>Smart routing rules</li>
+              <li>Advanced analytics</li>
+              <li>5 team members</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Scale</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>SLA and audit logs</li>
+              <li>SSO + enterprise controls</li>
+              <li>Dedicated support</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
